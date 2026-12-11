@@ -22,13 +22,13 @@
        under other version numbers sets the release to check against as UmbracoPackageValidationBaselineVersion in its
        block; a new major has none. -->
   <PropertyGroup Condition="'$(UmbracoMajor)' == '17'">
-    <UmbracoVersion Condition="'$(UmbracoVersion)' == ''">17.8.2</UmbracoVersion>
+    <UmbracoVersion Condition="'$(UmbracoVersion)' == ''">17.9.0</UmbracoVersion>
     <UmbracoTargetFramework>net10.0</UmbracoTargetFramework>
     <UmbracoAiVersion>17.8.2</UmbracoAiVersion>
-    <UmbracoAutomateVersion>17.6.0</UmbracoAutomateVersion>
-    <UmbracoAiOpenAIVersion>17.3.3</UmbracoAiOpenAIVersion>
-    <UmbracoAiAnthropicVersion>17.1.5</UmbracoAiAnthropicVersion>
-    <UmbracoAiMicrosoftFoundryVersion>17.0.7</UmbracoAiMicrosoftFoundryVersion>
+    <UmbracoAutomateVersion>17.6.1</UmbracoAutomateVersion>
+    <UmbracoAiOpenAIVersion>17.3.4</UmbracoAiOpenAIVersion>
+    <UmbracoAiAnthropicVersion>17.1.6</UmbracoAiAnthropicVersion>
+    <UmbracoAiMicrosoftFoundryVersion>17.0.8</UmbracoAiMicrosoftFoundryVersion>
   </PropertyGroup>
   <PropertyGroup Condition="'$(UmbracoMajor)' == '18'">
     <UmbracoVersion Condition="'$(UmbracoVersion)' == ''">18.3.2</UmbracoVersion>
