@@ -21,7 +21,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@umbraco-cms/backoffice": "17.8.2",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
     "chalk": "^6.0.1",
     "cross-env": "^10.1.0",
     "node-fetch": "^3.3.2",
