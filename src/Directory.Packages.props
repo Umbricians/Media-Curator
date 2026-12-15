@@ -13,7 +13,7 @@
     <PackageVersion Include="Umbraco.AI" Version="$(UmbracoAiVersionRange)" />
     <PackageVersion Include="Umbraco.Automate.Core" Version="$(UmbracoAutomateVersionRange)" />
 
-    <PackageVersion Include="MetadataExtractor" Version="2.9.3" />
+    <PackageVersion Include="MetadataExtractor" Version="2.10.0" />
     <!-- Umbraco 17 only: Umbraco 18 replaced Swashbuckle with Microsoft.AspNetCore.OpenApi. -->
     <PackageVersion Include="Swashbuckle.AspNetCore" Version="10.3.1" />
 
